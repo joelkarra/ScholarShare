@@ -1,0 +1,6 @@
+{
+  "name": "ScholarShare",
+  "description": "Research Collaboration and Resource Sharing Management System — Share Knowledge. Connect with Scholars. Collaborate. Research. Publish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
